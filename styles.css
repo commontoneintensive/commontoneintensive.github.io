@@ -106,13 +106,14 @@ button.text-link:disabled { color: var(--blue); cursor: not-allowed; }
 .learning-section .curriculum-grid article::before { content: none; }
 .learning-section .curriculum-grid h3 { line-height: 1.45; }
 .learning-section .curriculum-grid p { max-width: none; margin: 0; line-height: 1.45; }
-.faculty-preview { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px 32px; margin-top: 36px; }
+.faculty-preview { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px 32px; margin-top: 36px; }
 .page-index .faculty-preview { margin-top: 30.6px; }
 .faculty-preview article { display: grid; grid-template-rows: subgrid; grid-row: span 5; min-width: 0; }
 .portrait-link { display: block; align-self: start; border-radius: var(--portrait-arch); text-decoration: none; }
 .portrait { display: block; width: 100%; aspect-ratio: 4 / 5; height: auto; object-fit: cover; border-radius: var(--portrait-arch); border: 0; }
 img.portrait { object-position: 50% 30%; }
 img.portrait-yijin-wang { object-position: 50% 0; }
+img.portrait-pin-hsuan-chen { object-position: 50% 0; }
 .role { display: flex; flex-wrap: wrap; gap: 0 14px; color: var(--muted); font-size: var(--text-size); font-weight: 400; line-height: 1.6; }
 .faculty-preview h3 { margin-top: 12px; font-size: var(--section-size); }
 .faculty-preview h3 a, .profile-copy h2 a { text-decoration: none; }
@@ -192,7 +193,8 @@ input:disabled, textarea:disabled { opacity: 1; background: var(--ivory); cursor
   html { scroll-padding-top: 28px; }
   .hero-grid { gap: 44px; }
   .intro-layout, .editorial-layout, .practical-layout, .inquiry-layout, .faq-section, .biography-layout, .faculty-profile { gap: 44px; }
-  .faculty-preview { column-gap: 26px; }
+  .faculty-preview { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 26px; }
+  .faculty-preview article:nth-child(n + 3) { margin-top: 32px; }
 }
 @media (max-width: 900px) {
   :root { --display-size: 40px; --section-size: 26px; }
