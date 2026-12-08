@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 520" fill="none" focusable="false">
+  <!-- Interweaving musical voices, without reference to a particular instrument. -->
+  <rect width="480" height="520" rx="16" fill="#D6EAF2"/>
+  <rect x="20" y="20" width="440" height="480" rx="14" fill="#FBF6F3"/>
+  <path d="M62 414V201C62 125 111 78 184 76C265 74 292 116 349 139C391 156 416 190 416 244V414Z" fill="#B3D7E5"/>
+
+  <!-- Three gently curving ribbons leave room for distinct phrases to answer each other. -->
+  <g stroke="#FBF6F3" stroke-width="66">
+    <path d="M47 185C173 206 249 114 431 146"/>
+    <path d="M49 290C173 242 282 333 431 282"/>
+    <path d="M47 397C177 449 279 345 431 379"/>
+  </g>
+  <g stroke="#143B81" stroke-width="1" opacity=".27">
+    <path d="M47 169C173 190 249 98 431 130"/>
+    <path d="M47 177C173 198 249 106 431 138"/>
+    <path d="M47 185C173 206 249 114 431 146"/>
+    <path d="M47 193C173 214 249 122 431 154"/>
+    <path d="M47 201C173 222 249 130 431 162"/>
+
+    <path d="M49 274C173 226 282 317 431 266"/>
+    <path d="M49 282C173 234 282 325 431 274"/>
+    <path d="M49 290C173 242 282 333 431 282"/>
+    <path d="M49 298C173 250 282 341 431 290"/>
+    <path d="M49 306C173 258 282 349 431 298"/>
+
+    <path d="M47 381C177 433 279 329 431 363"/>
+    <path d="M47 389C177 441 279 337 431 371"/>
+    <path d="M47 397C177 449 279 345 431 379"/>
+    <path d="M47 405C177 457 279 353 431 387"/>
+    <path d="M47 413C177 465 279 361 431 395"/>
+  </g>
+
+  <!-- First phrase: a rising melody. -->
+  <g fill="#143B81" stroke="#143B81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="111" cy="191" rx="10" ry="6.6" transform="rotate(-22 111 191)" stroke="none"/>
+    <path d="M120 188V136"/>
+    <ellipse cx="189" cy="177" rx="10" ry="6.6" transform="rotate(-22 189 177)" stroke="none"/>
+    <ellipse cx="241" cy="157" rx="10" ry="6.6" transform="rotate(-22 241 157)" stroke="none"/>
+    <path d="M198 174V119L250 99V154" fill="none"/>
+    <path d="M198 119L250 99V106L198 126Z" stroke="none"/>
+    <ellipse cx="348" cy="146" rx="10" ry="6.6" transform="rotate(-22 348 146)" fill="#FBF6F3"/>
+    <path d="M357 143V92"/>
+  </g>
+
+  <!-- An answering voice, with just one warm common tone. -->
+  <g fill="#143B81" stroke="#143B81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="127" cy="275" rx="10" ry="6.6" transform="rotate(-22 127 275)" fill="#FBF6F3"/>
+    <path d="M136 272V221"/>
+    <ellipse cx="325" cy="299" rx="10" ry="6.6" transform="rotate(-22 325 299)" stroke="none"/>
+    <ellipse cx="374" cy="284" rx="10" ry="6.6" transform="rotate(-22 374 284)" stroke="none"/>
+    <path d="M334 296V242L383 227V281" fill="none"/>
+    <path d="M334 242L383 227V234L334 249Z" stroke="none"/>
+  </g>
+  <g fill="#ECBC61" stroke="#ECBC61" stroke-width="2.2" stroke-linecap="round">
+    <ellipse cx="238" cy="288" rx="12" ry="8" transform="rotate(-22 238 288)" stroke="none"/>
+    <path d="M248.5 285V224"/>
+  </g>
+
+  <!-- A lower phrase completes the conversation. -->
+  <g fill="#143B81" stroke="#143B81" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse cx="115" cy="411" rx="10" ry="6.6" transform="rotate(-22 115 411)" stroke="none"/>
+    <ellipse cx="168" cy="403" rx="10" ry="6.6" transform="rotate(-22 168 403)" stroke="none"/>
+    <path d="M124 408V354L177 346V400" fill="none"/>
+    <path d="M124 354L177 346V353L124 361Z" stroke="none"/>
+    <ellipse cx="266" cy="379" rx="10" ry="6.6" transform="rotate(-22 266 379)" stroke="none"/>
+    <path d="M275 376V324"/>
+    <ellipse cx="362" cy="374" rx="10" ry="6.6" transform="rotate(-22 362 374)" fill="#FBF6F3"/>
+    <path d="M371 371V319"/>
+  </g>
+
+  <!-- Quiet phrasing arcs echo the curved section dividers on the page. -->
+  <g stroke="#143B81" stroke-width="1.2" stroke-linecap="round" opacity=".4">
+    <path d="M174 198C206 209 250 188 268 171"/>
+    <path d="M115 316C157 340 227 344 260 318"/>
+    <path d="M250 418C285 435 332 428 365 407"/>
+  </g>
+</svg>
